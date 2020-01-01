@@ -3,4 +3,7 @@
 L'auteur décline toute responsabilité sur ...
 
 _ Installation
-- Utilisation
+_ Utilisation
+_ Screenshot
+_ Demo vidéo.
+_ Démo en ligne ?
